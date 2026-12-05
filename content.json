@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "eyebrow": "Latest briefing",
   "heading": "Technology & Trends",
   "items": [
     {
-      "tag": "Cloud & Sovereignty",
-      "headline": "European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education",
-      "summary": "European Digital Infrastructure Consortium launches today to strengthen digital sovereignty in education Anonymous (not verified) Fri, 11/20/2026 - 11:30 Today, the European Commission and eight Member States are launching the European Digital Infrastructure Consortium on Education (EDU-EDIC) to pool resources and develop shared, secure and interoperable digital infrastructure and services for education.",
-      "source": "European Commission",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/european-digital-infrastructure-consortium-launches-today-strengthen-digital-sovereignty-education"
+      "tag": "Public Sector",
+      "headline": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
     },
     {
       "tag": "Finance & Risk",
-      "headline": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-      "summary": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto and payment platforms. The findings, detailed by CloudSEK after discovering an exposed folder containing development files, detail a commercial malware offering for remote.",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+      "headline": "ESMA and national authorities to examine the use of AI in investment services",
+      "summary": "ESMA and national authorities to examine the use of AI in investment services 01 December 2026 Investor protection The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, will launch a Common Supervisory Action (CSA) with national competent authorities (NCAs) to examine how firms use artificial intelligence (AI) and other innovative technologies when providing…",
+      "source": "ESMA",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services"
     },
     {
-      "tag": "Cloud & Sovereignty",
-      "headline": "AI readiness to become a critical factor in GCC M&A due diligence",
-      "summary": "Denodo’s Gabriele Obino argues that data governance, sovereignty and business context should be assessed alongside financial performance as Gulf businesses prepare for a wave of acquisitions.",
-      "source": "Computer Weekly",
-      "url": "https://www.computerweekly.com/news/366655480/AI-readiness-to-become-a-critical-factor-in-GCC-MA-due-diligence"
+      "tag": "EU Regulation",
+      "headline": "Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate “From Innovation to Market: Enabling Growth and Scale Up in Europe's Space Ecosystem”",
+      "summary": "European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan, Ministers, Excellencies, Ladies and Gentlemen, This debate comes at the right moment. Our space sector is being reshaped. Fast. Space d",
+      "source": "European Commission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706"
     }
   ]
 }
