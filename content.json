@@ -1,14 +1,21 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "eyebrow": "Latest briefing",
   "heading": "Technology & Trends",
   "items": [
     {
-      "tag": "Public Sector",
-      "headline": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned…",
+      "tag": "AI & Automation",
+      "headline": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them",
       "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+    },
+    {
+      "tag": "Cloud & Sovereignty",
+      "headline": "Why staged migration discipline still matters for modern estates",
+      "summary": "Lessons from moving 100TB of banking SQL Server workloads show why live traffic mapping, clear recovery choices and realistic cutover windows beat hype in cloud and AI transitions.",
+      "source": "Computer Weekly",
+      "url": "https://www.computerweekly.com/opinion/Why-staged-migration-discipline-still-matters-for-modern-estates"
     },
     {
       "tag": "Finance & Risk",
@@ -16,13 +23,6 @@
       "summary": "ESMA and national authorities to examine the use of AI in investment services 01 December 2026 Investor protection The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, will launch a Common Supervisory Action (CSA) with national competent authorities (NCAs) to examine how firms use artificial intelligence (AI) and other innovative technologies when providing…",
       "source": "ESMA",
       "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services"
-    },
-    {
-      "tag": "EU Regulation",
-      "headline": "Statement by Commissioner Andrius Kubilius in the COMPET Council (Space) in the policy debate “From Innovation to Market: Enabling Growth and Scale Up in Europe's Space Ecosystem”",
-      "summary": "European Commission Speech Brussels, 04 Dec 2026 Dear Chair, dear Alan, Ministers, Excellencies, Ladies and Gentlemen, This debate comes at the right moment. Our space sector is being reshaped. Fast. Space d",
-      "source": "European Commission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2706"
     }
   ]
 }
