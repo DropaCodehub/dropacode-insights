@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "eyebrow": "Latest briefing",
   "heading": "Technology & Trends",
   "items": [
@@ -11,11 +11,11 @@
       "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
     },
     {
-      "tag": "Cloud & Sovereignty",
-      "headline": "Why staged migration discipline still matters for modern estates",
-      "summary": "Lessons from moving 100TB of banking SQL Server workloads show why live traffic mapping, clear recovery choices and realistic cutover windows beat hype in cloud and AI transitions.",
+      "tag": "Finance & Risk",
+      "headline": "UK government launches National Cyber Action Plan at ‘time of reckoning’",
+      "summary": "The government launches a National Cyber Action Plan, banning ransomware payments by public bodies and mandating ransomware reporting. The plan also includes investment in AI offensive capabilities.",
       "source": "Computer Weekly",
-      "url": "https://www.computerweekly.com/opinion/Why-staged-migration-discipline-still-matters-for-modern-estates"
+      "url": "https://www.computerweekly.com/news/366655650/UK-government-launches-National-Cyber-Action-Plan-at-time-of-reckoning"
     },
     {
       "tag": "Finance & Risk",
