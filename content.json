@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "eyebrow": "Latest briefing",
   "heading": "Technology & Trends",
   "items": [
     {
-      "tag": "AI & Automation",
-      "headline": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-      "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+      "tag": "EU Regulation",
+      "headline": "Commission welcomes Member States' agreement on the recast of the Directive on Administrative Cooperation in taxation",
+      "summary": "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the general approach reached by EU ministers in the Economic and Financial Affairs Council today on the recast of the Directive on Administrative Cooperation in the field of taxation (DAC)",
+      "source": "European Commission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2806"
     },
     {
-      "tag": "Finance & Risk",
-      "headline": "UK government launches National Cyber Action Plan at ‘time of reckoning’",
-      "summary": "The government launches a National Cyber Action Plan, banning ransomware payments by public bodies and mandating ransomware reporting. The plan also includes investment in AI offensive capabilities.",
+      "tag": "EU Regulation",
+      "headline": "Commission welcomes Member States' agreement to protect public health with a modernised tobacco taxation framework",
+      "summary": "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the general approach reached by EU ministers in the Economic and Financial Affairs Council today on the revision of the EU's Tobacco Taxation Directive",
+      "source": "European Commission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805"
+    },
+    {
+      "tag": "Cloud & Sovereignty",
+      "headline": "US investigates more hacks of defence infrastructure",
+      "summary": "US government bodies remain a key target in an ongoing wave of AI-linked cyber attacks, as reports emerge of multiple incidents affecting defensive infrastructure.",
       "source": "Computer Weekly",
-      "url": "https://www.computerweekly.com/news/366655650/UK-government-launches-National-Cyber-Action-Plan-at-time-of-reckoning"
-    },
-    {
-      "tag": "Finance & Risk",
-      "headline": "ESMA and national authorities to examine the use of AI in investment services",
-      "summary": "ESMA and national authorities to examine the use of AI in investment services 01 December 2026 Investor protection The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, will launch a Common Supervisory Action (CSA) with national competent authorities (NCAs) to examine how firms use artificial intelligence (AI) and other innovative technologies when providing…",
-      "source": "ESMA",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services"
+      "url": "https://www.computerweekly.com/news/366655893/US-investigates-more-hacks-of-defence-infrastructure"
     }
   ]
 }
