@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-13",
   "eyebrow": "Latest briefing",
   "heading": "Technology & Trends",
   "items": [
@@ -18,11 +18,11 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805"
     },
     {
-      "tag": "Cloud & Sovereignty",
-      "headline": "US investigates more hacks of defence infrastructure",
-      "summary": "US government bodies remain a key target in an ongoing wave of AI-linked cyber attacks, as reports emerge of multiple incidents affecting defensive infrastructure.",
-      "source": "Computer Weekly",
-      "url": "https://www.computerweekly.com/news/366655893/US-investigates-more-hacks-of-defence-infrastructure"
+      "tag": "Finance & Risk",
+      "headline": "ESMA and national authorities to examine the use of AI in investment services",
+      "summary": "ESMA and national authorities to examine the use of AI in investment services 01 December 2026 Investor protection The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, will launch a Common Supervisory Action (CSA) with national competent authorities (NCAs) to examine how firms use artificial intelligence (AI) and other innovative technologies when providing…",
+      "source": "ESMA",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services"
     }
   ]
 }
