@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "eyebrow": "Latest briefing",
   "heading": "Technology & Trends",
   "items": [
-    {
-      "tag": "EU Regulation",
-      "headline": "Commission welcomes Member States' agreement on the recast of the Directive on Administrative Cooperation in taxation",
-      "summary": "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the general approach reached by EU ministers in the Economic and Financial Affairs Council today on the recast of the Directive on Administrative Cooperation in the field of taxation (DAC)",
-      "source": "European Commission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2806"
-    },
-    {
-      "tag": "EU Regulation",
-      "headline": "Commission welcomes Member States' agreement to protect public health with a modernised tobacco taxation framework",
-      "summary": "European Commission Press release Brussels, 11 Dec 2026 The European Commission welcomes the general approach reached by EU ministers in the Economic and Financial Affairs Council today on the revision of the EU's Tobacco Taxation Directive",
-      "source": "European Commission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2805"
-    },
     {
       "tag": "Finance & Risk",
       "headline": "ESMA and national authorities to examine the use of AI in investment services",
       "summary": "ESMA and national authorities to examine the use of AI in investment services 01 December 2026 Investor protection The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, will launch a Common Supervisory Action (CSA) with national competent authorities (NCAs) to examine how firms use artificial intelligence (AI) and other innovative technologies when providing…",
       "source": "ESMA",
       "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services"
+    },
+    {
+      "tag": "EU Regulation",
+      "headline": "Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act",
+      "summary": "European Commission Speech Strasbourg, 15 Dec 2026 The world of work has changed. Our rules must keep pace. Twenty years ago, we did not have AI or today's always-on culture. Today, the European Commission is pr",
+      "source": "European Commission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839"
+    },
+    {
+      "tag": "EU Regulation",
+      "headline": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+      "summary": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure).",
+      "source": "European Commission",
+      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
     }
   ]
 }
