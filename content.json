@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "eyebrow": "Latest briefing",
   "heading": "Technology & Trends",
   "items": [
     {
-      "tag": "Finance & Risk",
-      "headline": "ESMA and national authorities to examine the use of AI in investment services",
-      "summary": "ESMA and national authorities to examine the use of AI in investment services 01 December 2026 Investor protection The European Securities and Markets Authority (ESMA), the EU’s financial markets regulator and supervisor, will launch a Common Supervisory Action (CSA) with national competent authorities (NCAs) to examine how firms use artificial intelligence (AI) and other innovative technologies when providing…",
-      "source": "ESMA",
-      "url": "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services"
+      "tag": "EU Regulation",
+      "headline": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
+      "summary": "European Commission Joint press release Brussels, 17 Dec 2026 Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund",
+      "source": "European Commission",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862"
     },
     {
       "tag": "EU Regulation",
-      "headline": "Remarks by Executive Vice-President Mînzatu on the Quality Jobs Act",
-      "summary": "European Commission Speech Strasbourg, 15 Dec 2026 The world of work has changed. Our rules must keep pace. Twenty years ago, we did not have AI or today's always-on culture. Today, the European Commission is pr",
+      "headline": "EU adopts 22nd package of sanctions against Russia",
+      "summary": "European Commission Press release Brussels, 17 Dec 2026 The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia",
       "source": "European Commission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2839"
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867"
     },
     {
       "tag": "EU Regulation",
-      "headline": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
-      "summary": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to Amazon Web Services (AWS), and Microsoft, with respect to Microsoft Azure (Azure).",
-      "source": "European Commission",
-      "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
+      "headline": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with…",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
     }
   ]
 }
