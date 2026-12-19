@@ -1,28 +1,28 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-19",
   "eyebrow": "Latest briefing",
   "heading": "Technology & Trends",
   "items": [
     {
       "tag": "EU Regulation",
-      "headline": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
-      "summary": "European Commission Joint press release Brussels, 17 Dec 2026 Today, the European Commission and the European Investment Bank announced the disbursement of €2.72 billion in EU Emissions Trading System (EU ETS) revenues via the Modernisation Fund",
+      "headline": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
+      "summary": "European Commission Press release Brussels, 17 Dec 2026 Today, the European Commission adopted the tentative allocation under the second call for the Security Action for Europe (SAFE) instrument. The financial support provided under the second call will help Member States to further boost the EU's defence capabilities, address critical capability gaps and to purchase defence products together",
       "source": "European Commission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862"
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877"
     },
     {
       "tag": "EU Regulation",
-      "headline": "EU adopts 22nd package of sanctions against Russia",
-      "summary": "European Commission Press release Brussels, 17 Dec 2026 The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia",
-      "source": "European Commission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867"
+      "headline": "New Q&As available",
+      "summary": "New Q&As available 18 December 2026 MiFID - Secondary Markets Trade Repositories The European Securities and Markets Authority (ESMA), the EU's securities markets regulator, has published or updated the following questions and answer: European Market Infrastructure Regulation (EMIR) FIRDS fields 8 to 11 (1700) EMIR Trade Repositories access to authorities under points (r) and (t) of Article 81(3)…",
+      "source": "ESMA",
+      "url": "https://www.esma.europa.eu/press-news/esma-news/new-qas-available-28"
     },
     {
       "tag": "EU Regulation",
-      "headline": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with…",
-      "source": "The Hacker News",
-      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+      "headline": "EBA E-mail alert 17 December, 2026",
+      "summary": "EBA E-mail alert 17 December, 2026 Date 17/12/2026 Anonymous (not verified) Thu, 12/17/2026 - 17:00 News & Press The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage The EBA proposes targeted simplifications to EU remuneration rules.",
+      "source": "European Banking Authority",
+      "url": "https://www.eba.europa.eu/node/20375"
     }
   ]
 }
