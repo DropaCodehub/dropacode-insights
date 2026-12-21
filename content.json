@@ -1,15 +1,8 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "eyebrow": "Latest briefing",
   "heading": "Technology & Trends",
   "items": [
-    {
-      "tag": "EU Regulation",
-      "headline": "Commission announces tentative allocation of remaining €12.7 billion under SAFE",
-      "summary": "European Commission Press release Brussels, 17 Dec 2026 Today, the European Commission adopted the tentative allocation under the second call for the Security Action for Europe (SAFE) instrument. The financial support provided under the second call will help Member States to further boost the EU's defence capabilities, address critical capability gaps and to purchase defence products together",
-      "source": "European Commission",
-      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2877"
-    },
     {
       "tag": "EU Regulation",
       "headline": "New Q&As available",
@@ -23,6 +16,13 @@
       "summary": "EBA E-mail alert 17 December, 2026 Date 17/12/2026 Anonymous (not verified) Thu, 12/17/2026 - 17:00 News & Press The EBA finds evidence that environmental and social factors affect credit risk, but supports using supervisory tools rather than introducing specific capital requirements at this stage The EBA proposes targeted simplifications to EU remuneration rules.",
       "source": "European Banking Authority",
       "url": "https://www.eba.europa.eu/node/20375"
+    },
+    {
+      "tag": "Cloud & Sovereignty",
+      "headline": "Burnham’s plan for Britain: Focus on sovereign chips and AI",
+      "summary": "The 10-Year Plan for Britain covers funding AI and homegrown AI startups along with a goal to boost public procurement of British tech.",
+      "source": "Computer Weekly",
+      "url": "https://www.computerweekly.com/news/366655927/Burnhams-plan-for-Britain-Focus-on-sovereign-chips-and-AI"
     }
   ]
 }
