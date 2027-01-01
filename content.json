@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "eyebrow": "Latest briefing",
   "heading": "Technology & Trends",
   "items": [
@@ -18,11 +18,11 @@
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2892"
     },
     {
-      "tag": "Security",
-      "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...].",
-      "source": "BleepingComputer",
-      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+      "tag": "AI & Automation",
+      "headline": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and.",
+      "source": "The Hacker News",
+      "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
     }
   ]
 }
